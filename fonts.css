@@ -1,0 +1,89 @@
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/manrope-1.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/manrope-2.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/manrope-3.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(fonts/inter-1.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(fonts/inter-2.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(fonts/inter-3.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(fonts/inter-4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/ibm-plex-mono-1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/ibm-plex-mono-2.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Noto Sans SC';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(fonts/noto-sans-sc-1.woff2) format('woff2');
+  unicode-range: U+3001-3002, U+4e00, U+4e0a-4e0b, U+4e0d-4e0e, U+4e24, U+4e2a, U+4e2d, U+4e3a, U+4e49, U+4e58, U+4e5f-4e60, U+4e8e, U+4e92, U+4ea4, U+4ea7, U+4eab, U+4eba, U+4ecd-4ece, U+4ee3, U+4ee5, U+4eec, U+4ef6-4ef7, U+4f30, U+4f4d-4f4e, U+4f53, U+4f55, U+4f5c, U+4f7f, U+4f8b, U+4f9b, U+4fdd, U+4fe1, U+5019, U+503c, U+5047, U+505c, U+5085, U+5143, U+5145, U+5165, U+5171, U+5173, U+5176, U+518d, U+51b3, U+51b5, U+51c6, U+51cf, U+51e0, U+51fa, U+5206-5207, U+5212, U+5217, U+5224, U+522b, U+5230, U+5236, U+524d, U+529b, U+529f-52a0, U+52a8, U+5305, U+5316, U+533a, U+534f, U+5355, U+539f, U+53bb, U+53c2, U+53ca, U+53cd, U+53d1, U+53d6-53d8, U+53ec, U+53ef, U+53f6-53f7, U+5408, U+540c, U+540e, U+5411, U+5426, U+548c, U+54c1, U+5668, U+56de, U+56fe, U+5728, U+5747, U+5757, U+5766, U+578b, U+57df, U+57fa, U+5851, U+5904, U+5907, U+590d, U+591a, U+5931, U+5934, U+5982, U+59cb, U+5b66, U+5b8c, U+5b9a, U+5b9e, U+5bb9, U+5bf9, U+5c04, U+5c06, U+5c31, U+5c42, U+5c55, U+5d4c, U+5dee, U+5df2, U+5e03, U+5e26, U+5e72-5e73, U+5e76, U+5e8f, U+5e94, U+5ea6, U+5f00, U+5f02, U+5f0f, U+5f15, U+5f31, U+5f52, U+5f55, U+5f71, U+5f81, U+5f84-5f85, U+5f97, U+5fc5, U+5ff5, U+6001, U+6027, U+603b, U+6089, U+60c5, U+610f, U+611f, U+6210-6211, U+6216, U+6240, U+6253, U+6295, U+62d2, U+62df, U+62e9, U+62ec, U+6307, U+6309, U+6349, U+6355, U+635f, U+6362, U+636e, U+63a5, U+63a7-63a8, U+63d0, U+652f, U+6536, U+6570, U+6574, U+6587, U+6599, U+65ad, U+65b0, U+65b9, U+65e0, U+65e2, U+65e8, U+65f6, U+6620, U+662f, U+6700, U+6709, U+672a, U+672c, U+673a, U+6761, U+6765, U+6784, U+679c, U+67b6, U+67d0, U+67e5, U+6807, U+6811, U+6821, U+6837-6838, U+68af, U+68c0, U+6982, U+6a21, U+6b21, U+6b62-6b64, U+6b8b, U+6bb5, U+6bcf, U+6bd4, U+6c47, U+6cbf, U+6cd5, U+6d41, U+6d4b, U+6d4f, U+6d88, U+6e90, U+6f14, U+6f5c, U+70b9, U+719f, U+724c, U+7279, U+72b6, U+72ec, U+732e, U+7387, U+73b0, U+7406, U+751f, U+7528, U+7531, U+7559, U+7684, U+76d1, U+76ee, U+76f8, U+770b, U+771f, U+7763, U+77e5, U+77ed, U+7801, U+7814, U+786e, U+793a, U+7a0b, U+7a33, U+7a3f, U+7a76, U+7acb, U+7b26, U+7b2c, U+7b49, U+7b54, U+7b7e, U+7b97, U+7c7b, U+7c92, U+7c97, U+7cfb, U+7d20, U+7ea6-7ea7, U+7eaf, U+7ebf, U+7ec3, U+7ec6, U+7ec8, U+7ecf, U+7ed3, U+7edf, U+7eea, U+7ef4, U+7f16, U+7f6e, U+8003, U+805a, U+80fd, U+81ea, U+81f3, U+8282, U+82f1, U+853d, U+8651, U+878d, U+884c, U+8865, U+8868, U+8870, U+88ab, U+8981, U+89c1-89c2, U+89c4, U+89c6, U+89c8, U+8ba1, U+8bad-8bae, U+8bb0, U+8bba, U+8bbe, U+8bc1, U+8bc4, U+8bc6, U+8bcd, U+8bd5, U+8be6, U+8bed, U+8c03, U+8c31, U+8d44, U+8d85, U+8d8a, U+8db3, U+8def, U+8f83, U+8f93, U+8fbe, U+8fc7, U+8fd1, U+8fd8, U+8fdb, U+9002, U+9009, U+9010, U+901a, U+9020, U+9053, U+906e, U+90e8, U+914d, U+91c7, U+91cc, U+91cf, U+94fe, U+952e, U+95e8, U+95ed-95ee, U+95f4, U+9608, U+9636, U+968f, U+96be, U+96c6, U+9700, U+9760, U+9762, U+9879, U+987b, U+9884, U+9891, U+9898, U+9a8c, U+9aa8, U+9ad8, U+9f50, U+ff0c, U+ff0f;
+}

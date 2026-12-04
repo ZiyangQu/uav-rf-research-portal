@@ -1,0 +1,117 @@
+.portal-page.architecture-page { padding-top: clamp(20px, 2.75vw, 40px); }
+.architecture-page .architecture-heading { margin-bottom: 10px; }
+.architecture-page .architecture-crumb {
+  position: static;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.architecture-crumb a { color: var(--text-secondary); font: inherit; text-transform: none; }
+.architecture-crumb span { text-transform: none; }
+.architecture-crumb a:hover { color: var(--accent-rf); }
+.architecture-eyebrow { color: var(--accent-rf); font: 400 12px/1.5 var(--font-technical); text-transform: uppercase; }
+.architecture-heading h1 { margin-block: 5px 10px; }
+.architecture-page .architecture-subtitle { font-size: 1.04rem; color: var(--text-primary); }
+.architecture-intro { max-width: 80ch; color: var(--text-secondary); }
+.architecture-abstract { margin-top: 9px; }
+.architecture-abstract summary { width: fit-content; font-size: .87rem; color: var(--accent-rf); }
+.architecture-abstract h2 { margin-block: 8px; font-size: 1.15rem; }
+.architecture-abstract p { margin-bottom: 12px; }
+.architecture-concepts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: .84rem;
+}
+.architecture-concepts li { padding-left: 8px; border-left: 2px solid var(--border-subtle); }
+.architecture-concepts li:first-child { border-color: var(--accent-rf); }
+.architecture-concepts li:nth-child(2) { border-color: var(--accent-jepa); }
+.architecture-concepts li:last-child { border-color: var(--accent-unknown); }
+
+.architecture-interactive { margin-top: 26px; }
+.architecture-views, .architecture-steps { display: flex; flex-wrap: wrap; gap: 8px; }
+.architecture-views { margin-bottom: 13px; }
+.architecture-views button, .architecture-steps button {
+  padding: 6px 11px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+  font: 500 .84rem/1.55 var(--font-body);
+}
+.architecture-views button:hover, .architecture-steps button:hover { color: var(--text-primary); border-color: var(--text-muted); }
+.architecture-views button[aria-pressed="true"], .architecture-steps button[aria-pressed="true"] {
+  color: var(--accent-rf);
+  border-color: var(--accent-rf);
+  background: var(--bg-elevated);
+}
+.architecture-interactive .portal-explorer {
+  grid-template-columns: minmax(0, 2.7fr) minmax(0, 1fr);
+  gap: clamp(12px, 1.6vw, 22px);
+}
+.architecture-interactive .portal-diagram { position: relative; }
+.architecture-interactive .portal-inspector { max-width: none; }
+.architecture-interactive .portal-inspector h2 { font-size: clamp(1.15rem, 1.7vw, 1.5rem); }
+.architecture-scroll { overflow: auto; }
+.architecture-scroll:focus-visible { outline: 2px solid var(--accent-rf); outline-offset: 3px; }
+.architecture-interactive .architecture-graph { font-family: var(--font-body); }
+.architecture-tooltip {
+  position: absolute;
+  z-index: 2;
+  max-width: min(270px, 92%);
+  padding: 8px 11px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  color: var(--text-primary);
+  background: var(--bg-elevated);
+  font-size: .8rem;
+  line-height: 1.55;
+  pointer-events: none;
+}
+.architecture-tooltip span { display: block; }
+.architecture-tooltip[hidden] { display: none; }
+.architecture-scroll-hint { display: none; }
+
+.architecture-walkthrough {
+  padding-block: 17px;
+  margin-top: 22px;
+  border-block: var(--portal-rule);
+}
+.architecture-walkthrough h2 { margin-top: 0; }
+.architecture-steps button { text-align: start; }
+.architecture-step-number { margin-right: 7px; font: 400 12px/1.2 var(--font-technical); }
+.architecture-step-detail { min-width: 0; margin-top: 12px; color: var(--text-secondary); }
+.architecture-step-equation { overflow-x: auto; margin-top: 8px; color: var(--text-primary); font-family: var(--font-technical); }
+.architecture-page .research-equation { color: var(--text-primary); margin-block: 6px; border-color: var(--border-subtle); }
+.architecture-page .research-equation .katex { font-size: 1em; }
+.architecture-editorial {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 36px;
+  margin-top: 18px;
+}
+.architecture-editorial article { padding-inline-start: 13px; border-inline-start: 2px solid var(--accent-rf); }
+.architecture-editorial article:nth-child(2) { border-color: var(--accent-jepa); }
+.architecture-editorial p, .architecture-page .module-part > p { color: var(--text-secondary); }
+.architecture-math-flow {
+  color: var(--accent-rf);
+  margin-block: 14px 0;
+  font: 400 .86rem/1.55 var(--font-technical);
+}
+.architecture-decision .research-equation { padding-bottom: 17px; }
+
+@media (max-width: 1090px) {
+  .architecture-interactive .portal-explorer { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 680px) {
+  .architecture-editorial { grid-template-columns: minmax(0, 1fr); }
+  .architecture-views button, .architecture-steps button { flex: 1 1 calc(50% - 8px); }
+  .architecture-interactive .architecture-scroll .architecture-graph { min-width: 555px; }
+  .architecture-scroll-hint { display: block; margin-top: 4px; }
+}
